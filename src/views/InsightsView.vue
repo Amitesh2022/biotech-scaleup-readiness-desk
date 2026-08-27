@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Investment guidance</span><h2>Every biotech scale-up needs clear evidence, milestones and ownership</h2><p>Research teams, manufacturers and public investors can coordinate readiness decisions in one place.</p></section></template>
